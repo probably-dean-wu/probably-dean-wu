@@ -1,23 +1,51 @@
-# 💫 About Me:
-Aspiring to become either an AI Engineer<br>Studying Computer Science and Statistics at University of Toronto, Canada<br>Making games, websites and projects with LLM integration
+# Hi, I'm Dean.
 
+I'm a computer science and statistics student at the University of Toronto, working toward becoming an AI engineer. I build LLMs, games and small autonomous race cars.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/probably_dean_wu) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/dean-wu-86ba0b252) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Dean_Wu1) 
+[Website](https://deanwu.me) · [Resume](https://deanwu.me/resume) · [LinkedIn](https://www.linkedin.com/in/dean-wu-86ba0b252/) · [X](https://x.com/Dean_Wu1) · [Instagram](https://instagram.com/probably_dean_wu) · [Email](mailto:thisisdeanwu@gmail.com)
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=probably-dean-wu&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=probably-dean-wu&theme=dark&hide_border=false)<br/>
+### Recently
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=probably-dean-wu&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+- **LLM Engineer Intern, China Telecom (TeleAI)** · May – Aug 2026<br>
+  Built a LangChain/LangGraph assistant for WeCom that works with company documents and spreadsheets, and contributed the agent loop to internal agent-training and coding-agent harnesses.
+- **Software & Optimization Engineer, UofT Autonomous Scale Racing** · Oct 2025 – May 2026<br>
+  Architected a high-performance runtime on an Nvidia Jetson Orin NX for parallel ML and data workloads, with automated monitoring, watchdog restarts and remote orchestration over SSH.
+- **University of Toronto** · 2023 – present<br>
+  BSc in Computer Science, Statistics and Mathematics.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=probably-dean-wu&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### Selected work
 
----
-[![](https://visitcount.itsvg.in/api?id=probably-dean-wu&icon=0&color=0)](https://visitcount.itsvg.in)
+<table>
+  <tr>
+    <td width="88"><img src="assets/project-mura.webp" width="64" height="64" alt=""></td>
+    <td>
+      <b>Project Mura</b><br>
+      A top-down 2D action game with farming, fighting and world building, made in GameMaker Studio 2 with custom GLSL shaders.<br>
+      <a href="https://gx.games/games/g5pin6/projectmura/">Play</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="88"><img src="assets/springfield-village.webp" width="64" height="64" alt=""></td>
+    <td>
+      <b>SpringField Village</b><br>
+      A game about rescuing a village torn apart by monsters. Won Best Themed Game at the DPCDSB and Sheridan College game dev contest.<br>
+      <a href="https://gx.games/games/owhc19/springfield-village/">Play</a> · <a href="https://github.com/probably-dean-wu/SpringField-Village">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="88"><img src="assets/deanwu-me.webp" width="64" height="64" alt=""></td>
+    <td>
+      <b>deanwu.me</b><br>
+      My portfolio site, built with React, React Router and Vite and styled with plain CSS.<br>
+      <a href="https://deanwu.me">Visit</a> · <a href="https://github.com/probably-dean-wu/deanwu.me">Code</a>
+    </td>
+  </tr>
+</table>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+More on [deanwu.me/projects](https://deanwu.me/projects).
+
+### Tools
+
+**Languages** &nbsp; Python · Java · C++ · JavaScript · GameMaker Language · RISC-V Assembly<br>
+**AI** &nbsp; LangChain · LangGraph · ChromaDB · Pydantic<br>
+**Web and hardware** &nbsp; React · Vite · Node.js · Raspberry Pi · Arduino · Git
