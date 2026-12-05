@@ -1,5 +1,5 @@
 # 💫 About Me:
-Aspiring to become either a Software Engineer or AI Engineer<br>Studying Computer Science and Statistics at University of Toronto, Canada<br>Making games, websites and projects with LLM integration
+Aspiring to become either an AI Engineer<br>Studying Computer Science and Statistics at University of Toronto, Canada<br>Making games, websites and projects with LLM integration
 
 
 ## 🌐 Socials:
