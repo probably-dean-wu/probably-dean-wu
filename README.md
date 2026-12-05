@@ -1,6 +1,6 @@
 # Hi, I'm Dean.
 
-I'm a computer science and statistics student at the University of Toronto, working toward becoming an AI engineer. I build LLMs, games and small autonomous race cars.
+I'm a computer science and statistics student at the University of Toronto, working toward becoming an AI engineer. I build LLM agents, games and small autonomous race cars.
 
 [Website](https://deanwu.me) · [Resume](https://deanwu.me/resume) · [LinkedIn](https://www.linkedin.com/in/dean-wu-86ba0b252/) · [X](https://x.com/Dean_Wu1) · [Instagram](https://instagram.com/probably_dean_wu) · [Email](mailto:thisisdeanwu@gmail.com)
 
